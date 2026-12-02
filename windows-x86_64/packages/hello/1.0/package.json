@@ -1,0 +1,8 @@
+{
+  "description": "Comando de ejemplo que demuestra el flujo de instalación de paquetes.",
+  "files": ["hello.cmd"],
+  "binaries": {
+    "hello": "hello.cmd"
+  },
+  "dependencies": []
+}
