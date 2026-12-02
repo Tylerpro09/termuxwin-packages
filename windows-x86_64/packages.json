@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-02T19:23:17.340642+00:00",
+  "packages": {
+    "hello": {
+      "version": "1.0",
+      "description": "Comando de ejemplo que demuestra el flujo de instalación de paquetes.",
+      "platform": "windows-x86_64",
+      "archive": {
+        "url": "https://raw.githubusercontent.com/Tylerpro09/termuxwin-packages/main/windows-x86_64/archives/hello-1.0-windows-x86_64.zip",
+        "format": "zip",
+        "sha256": "8f819b5c018738c96a5c62e7728dddf157759c60a33b64ce790ad5d3dbcab3cf"
+      },
+      "binaries": {
+        "hello": "hello.cmd"
+      },
+      "dependencies": []
+    }
+  }
+}
