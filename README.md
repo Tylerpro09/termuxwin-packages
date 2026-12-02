@@ -12,6 +12,8 @@ Repositorio independiente de paquetes para TermuxWin en Windows x86_64. El gesto
 
 ## Crear o actualizar un paquete
 
+Toda contribución de paquetes debe entrar mediante **pull request** hacia `main`. No subas paquetes directamente a la rama principal. Consulta [CONTRIBUTING.md](CONTRIBUTING.md) antes de preparar la propuesta.
+
 Crea `windows-x86_64/packages/<nombre>/<versión>/package.json` y añade los archivos que se instalarán. Ejemplo de receta:
 
 ```json
