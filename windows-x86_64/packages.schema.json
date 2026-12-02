@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/termuxwin/windows-x86_64/packages.schema.json",
+  "title": "TermuxWin Windows x86_64 package index",
+  "type": "object",
+  "required": ["schema_version", "packages"],
+  "properties": {
+    "schema_version": { "const": 1 },
+    "generated_at": { "type": "string", "format": "date-time" },
+    "packages": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["version", "description", "platform", "archive"],
+        "properties": {
+          "version": { "type": "string", "pattern": "^[A-Za-z0-9._+-]+$" },
+          "description": { "type": "string" },
+          "platform": { "const": "windows-x86_64" },
+          "archive": {
+            "type": "object",
+            "required": ["url", "format", "sha256"],
+            "properties": {
+              "url": { "type": "string", "minLength": 1 },
+              "format": { "const": "zip" },
+              "sha256": { "type": "string", "pattern": "^[A-Fa-f0-9]{64}$" }
+            },
+            "additionalProperties": false
+          },
+          "binaries": {
+            "type": "object",
+            "additionalProperties": { "type": "string", "pattern": "^[^\\\\/:*?\"<>|]+(/[^\\\\/:*?\"<>|]+)*$" }
+          },
+          "dependencies": { "type": "array", "items": { "type": "string" }, "uniqueItems": true }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}
